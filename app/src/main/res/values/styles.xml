@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NexusLocalAI" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#00c2ff</item>
+        <item name="colorPrimaryDark">#030712</item>
+        <item name="colorAccent">#22d3ee</item>
+        <item name="android:windowBackground">#030712</item>
+        <item name="android:statusBarColor">#030712</item>
+    </style>
+</resources>
